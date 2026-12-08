@@ -1,0 +1,114 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1020;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    transition: 0.4s;
+}
+
+nav {
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    background: #151d33;
+}
+
+nav span, h1 span {
+    color: #62a0ff;
+}
+
+button {
+    padding: 10px 20px;
+    background: #477aff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.hero {
+    padding: 90px 20px;
+    animation: appear 1.5s ease;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 15px;
+}
+
+.hero h3 {
+    color: #62a0ff;
+    margin: 15px;
+    min-height: 25px;
+}
+
+.hero button {
+    margin-top: 25px;
+}
+
+section {
+    padding: 35px 10%;
+}
+
+section h2 {
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #151d33;
+    padding: 22px;
+    margin: 15px auto;
+    border-radius: 12px;
+    max-width: 650px;
+    transition: 0.4s;
+    border: 1px solid #293957;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #62a0ff;
+    box-shadow: 0 5px 25px #477aff44;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+footer {
+    padding: 25px;
+    background: #151d33;
+    margin-top: 30px;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width: 600px) {
+    .hero h1 { font-size: 32px; }
+    section { padding: 30px 5%; }
+}
+
+body.light {
+    background: #edf2ff;
+    color: #18233d;
+}
+
+body.light nav,
+body.light footer,
+body.light .card {
+    background: white;
+    color: #18233d;
+}
